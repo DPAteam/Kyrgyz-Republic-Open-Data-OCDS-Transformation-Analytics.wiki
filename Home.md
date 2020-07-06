@@ -3,7 +3,7 @@
 
 | Project name                                   | Location       | Beneficiary   | Duration      |
 | :---                                           |     :---:      | :---         |:---           |
-| Kyrgyz Republic: Implementation of Open Data Standards for Monitoring and Public Access to Public Procurement Information   | the Kyrgyz Republic   |[ the Ministry of Finance](http://www.minfin.gov.kg/)| 2019 – 2020   |
+| Kyrgyz Republic: Implementation of Open Data Standards for Monitoring and Public Access to Public Procurement Information   |Kyrgyz Republic   |[ Ministry of Finance](http://www.minfin.gov.kg/)| 2019 – 2020   |
 
 <p>
 
