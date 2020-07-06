@@ -34,7 +34,7 @@ Working with the EBRD GPA Technical Cooperation Facility, the Ministry of Financ
 * Generate automated public procurement reports;
 * Strengthen the transparency and integrity of governmental activities via open data;
 * Increase civic oversight and influence over public spending via analytics;
-* Mitigate risks and prevent corruption via the warning red flag tool.
+* Mitigate risks and prevent corruption via the warning red flag application.
 
 <p>
 The EBRD-developed vision to achieve these objectives contains two primary points:
