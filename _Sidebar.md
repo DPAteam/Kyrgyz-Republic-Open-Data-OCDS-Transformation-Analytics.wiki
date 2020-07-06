@@ -4,7 +4,7 @@
 
 **[Technological Solution and Implementation](https://github.com/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Technological-solution)** 
 
-* [Analytical application 'Observer']()
+* [Analytical application 'Observer'](https://github.com/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Current-Indicators)
   - [Current Indicators]()
   - [Statistics]()
   - [Data Storytelling]()
