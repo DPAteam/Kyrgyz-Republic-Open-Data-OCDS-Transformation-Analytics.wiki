@@ -9,7 +9,7 @@
   - [Statistics]( https://github.com/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Statistics)
   - [Data Storytelling](https://github.com/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Data-Storytelling)
   - [API & Export](https://github.com/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/API-&-Export)
-* [Reporting and monitoring module 'Explorer']()
+* [Reporting and monitoring module 'Explorer'](https://github.com/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Planning-stage)
   - [Planning stage]()
   - [Tender stage]()
   - [Contract stage]() 
