@@ -1,0 +1,21 @@
+***WiKi***
+
+**[Home](https://github.com/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki)**
+
+**[Technological Solution and Implementation](https://github.com/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Technological-solution)** 
+
+* [Analytical application 'Observer']()
+  - [Current Indicators]()
+  - [Statistics]()
+  - [Data Storytelling]()
+  - [API & Export]()
+* [Reporting and monitoring module 'Explorer']()
+  - [Planning stage]()
+  - [Tender stage]()
+  - [Contract stage]() 
+  - [Parties]()
+  - [Other Reports]()
+* [Open Data OCDS red flag application]()
+ - [Home page]()
+ - [Statistics mode]()
+ - [Bookmarks page]()
