@@ -12,7 +12,7 @@
 * [Reporting and monitoring module 'Explorer'](https://github.com/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Planning-stage)
   - [Planning stage](https://github.com/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Planning-stage)
   - [Tender stage](https://github.com/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Tender-stage)
-  - [Contract stage]() 
+  - [Contract stage](Contract stage) 
   - [Parties]()
   - [Other Reports]()
 * [Open Data OCDS red flag application]()
