@@ -30,7 +30,7 @@ To date, pilot TC projects on digital procurement and OCDS open data have been e
 Working with the EBRD GPA Technical Cooperation Facility, the Ministry of Finance decided to modernise its public procurement system, ensuring it can draw on the data stored within the national electronic procurement system to drive improved public procurement policies and to unleash the vast potential of the open data for innovation. It aimed to: 
 
 * Provide access to a single official open data source for standardised public procurement information; 
-* Provide improved public procurement statistics to guide decision making;
+* Improve public procurement statistics to guide decision making;
 * Generate automated public procurement reports;
 * Strengthen the transparency and integrity of governmental activities via open data;
 * Increase civic oversight and influence over public spending via analytics;
