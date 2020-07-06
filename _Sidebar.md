@@ -14,7 +14,7 @@
   - [Tender stage](https://github.com/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Tender-stage)
   - [Contract stage](https://github.com/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Contract-stage) 
   - [Parties](https://github.com/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Parties)
-  - [Other Reports]()
+  - [Other Reports](https://github.com/DPAteam/Kyrgyz-Republic-Open-Data-OCDS-Transformation-Analytics/wiki/Other-Reports)
 * [Open Data OCDS red flag application]()
    - [Home page]()
    - [Statistics mode]()
